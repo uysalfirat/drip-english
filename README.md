@@ -38,6 +38,10 @@ Bana verdiğin her cevapta drip-english skill'ini kullan. Seviyem B1.
 | Eko | İngilizce cümleler kalır, soru ve düzeltme olmaz |
 | Daha az / daha çok | İngilizce miktarı değişir |
 
+## İsteğe bağlı: kelime kartı widget'ı
+
+Sohbette kelime listesi yoktur. Kelimeleri ayrıca tekrar etmek istersen telefonunun ana ekranına küçük bir kart koyabilirsin. Kelimeler hazır bir listeden gelmez, Claude onları senin seviyene, işine ve ilgi alanlarına göre seçer. Bunun için Claude uygulaması ve ücretli bir Claude planı gerekir. Claude'a yapıştıracağın metin: [widget](widget/README.md)
+
 ## Bilmen gerekenler
 
 - Bu bir kurs değildir ve sınava hazırlamaz.
@@ -61,6 +65,8 @@ En çok işe yarayan katkı, kuralların bozulduğu gerçek bir örnek. Issue a�
 A skill for Turkish speakers who want to get used to English while they use an AI assistant for normal work. The assistant answers in Turkish and writes some of its simple sentences in English. There are no lessons, no word lists and no deadlines. Critical steps, numbers and warnings stay in Turkish up to B1 level.
 
 To install it in Claude, zip the `drip-english` folder and upload it as a skill. For other assistants, paste the rules into the custom instructions. To adapt it to another language, replace the Turkish parts and the examples.
+
+Optional: the [widget](widget/README.md) folder has a prompt for a flashcard widget on your phone's home screen. Claude picks the words for your level, job and interests. It needs the Claude app and a paid Claude plan.
 
 ## Lisans
 
